@@ -1,0 +1,8 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio local settings and caches
+.vs/
+*.user
+*.suo
